@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manevra Motors | Seçkin İkinci El Otomobil & Özel Oto Döşeme</title>
+    <meta name="description" content="Sancaktepe OTOMER Manevra Motors güvencesiyle ekspertiz garantili ikinci el otomobil alım-satım ve özel oto döşeme hizmetleri. Yetkili: Ömer Aydın.">
+    
+    <!-- Google Fonts: Cinzel & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0A0A0A',
+                        charcoal: '#121215',
+                        surface: '#18181C',
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F3E5AB',
+                            dark: '#9E7E1E',
+                        },
+                        offwhite: '#F4F4F6',
+                        silver: '#A1A1AA'
+                    },
+                    fontFamily: {
+                        display: ['Cinzel', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'gold-glow': '0 0 32px rgba(212, 175, 55, 0.22)',
+                        'gold-sm': '0 4px 18px rgba(212, 175, 55, 0.14)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0A0A0A; }
+        ::-webkit-scrollbar-thumb { background: #27272A; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
+
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #9E7E1E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-btn-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #AA8A26 100%);
+        }
+        .gold-btn-gradient:hover {
+            background: linear-gradient(135deg, #E5C14B 0%, #BD9B30 100%);
+        }
+
+        .glass-nav {
+            background: rgba(10, 10, 10, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        .dark-map-filter {
+            filter: grayscale(100%) invert(92%) contrast(86%) hue-rotate(180deg);
+        }
+
+        /* TR Plaka Stili */
+        .tr-plate {
+            display: inline-flex;
+            align-items: stretch;
+            background: #FFFFFF;
+            color: #111827;
+            border: 1.5px solid #1F2937;
+            border-radius: 4px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            overflow: hidden;
+            line-height: 1;
+        }
+        .tr-plate-blue {
+            background: #1D4ED8;
+            color: #FFFFFF;
+            font-size: 8px;
+            font-weight: 700;
+            padding: 2px 3px;
+            display: flex;
+            align-items: flex-end;
+        }
+        .tr-plate-text {
+            padding: 3px 6px;
+            font-size: 11px;
+        }
+    </style>
+</head>
+<body class="bg-obsidian text-offwhite font-sans antialiased selection:bg-gold selection:text-obsidian overflow-x-hidden">
+
+    <!-- Toast Bildirim Alanı -->
+    <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 pointer-events-none"></div>
+
+    <!-- 1. ÜST NAVİGASYON -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Marka Logosu -->
+                <a href="#anasayfa" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-surface border border-gold/50 flex items-center justify-center shadow-gold-sm group-hover:border-gold transition">
+                        <span class="font-display font-bold text-lg gold-text-gradient">MM</span>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-lg sm:text-xl tracking-wider text-offwhite block leading-none">
+                            MANEVRA <span class="text-gold">MOTORS</span>
+                        </span>
+                        <span class="text-[10px] tracking-[0.22em] text-silver uppercase mt-1 block">
+                            Oto Satış & Özel Döşeme
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Masaüstü Menü -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-silver">
+                    <a href="#vitrin" class="hover:text-gold transition py-2">Vitrin</a>
+                    <a href="#ozel-doseme" class="hover:text-gold transition py-2">Özel Döşeme Atölyesi</a>
+                    <a href="#iletisim" class="hover:text-gold transition py-2">İletişim</a>
+                </nav>
+
+                <!-- Sağ Aksiyonlar -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <a href="https://wa.me/905327328674" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+                       class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hover:bg-white/10 border border-white/15 hover:border-gold/50 text-offwhite font-semibold text-xs sm:text-sm transition">
+                        <i class="fa-brands fa-whatsapp text-gold text-base"></i>
+                        <span>WhatsApp</span>
+                    </a>
+
+                    <a href="tel:+905327328674" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl gold-btn-gradient text-obsidian font-bold text-xs sm:text-sm shadow-gold-sm hover:scale-[1.02] transition">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Hemen Ara</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" aria-label="Menü" class="md:hidden p-2.5 rounded-xl bg-surface border border-white/10 text-offwhite hover:text-gold transition">
+                        <i class="fa-solid fa-bars text-lg" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobil Menü -->
+        <div id="mobile-menu" class="hidden md:hidden bg-charcoal border-b border-gold/20 px-4 pt-2 pb-5 space-y-1.5">
+            <a href="#vitrin" class="mobile-link block px-4 py-3 rounded-xl text-offwhite hover:bg-white/5 hover:text-gold font-medium transition">Vitrin (6 Araç)</a>
+            <a href="#ozel-doseme" class="mobile-link block px-4 py-3 rounded-xl text-offwhite hover:bg-white/5 hover:text-gold font-medium transition">Özel Döşeme Atölyesi</a>
+            <a href="#iletisim" class="mobile-link block px-4 py-3 rounded-xl text-offwhite hover:bg-white/5 hover:text-gold font-medium transition">İletişim & Konum</a>
+        </div>
+    </header>
+
+    <!-- 2. HERO BÖLÜMÜ -->
+    <section id="anasayfa" class="relative min-h-[72vh] flex items-center border-b border-white/10 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="image_ae0e8c.jpg" 
+                 onerror="this.onerror=null;this.style.display='none';"
+                 alt="Manevra Motors Showroom" 
+                 class="w-full h-full object-cover object-center opacity-25">
+            <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/95 to-obsidian/70"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/70"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 w-full">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-surface/90 border border-gold/40 text-gold-light text-xs font-medium mb-6">
+                    <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                    <span>Sancaktepe OTOMER • Kurumsal Yetki Belgeli Galeri</span>
+                </div>
+
+                <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight text-offwhite mb-6">
+                    Ekspertiz Garantili <span class="gold-text-gradient">Seçkin Otomobiller</span> & <span class="gold-text-gradient">Özel Oto Döşeme</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-silver leading-relaxed mb-9 max-w-2xl font-light">
+                    Şeffaf boya-değişen raporlarıyla sunulan bakımlı araç portföyümüzü inceleyin veya aracınızın kabinini birinci sınıf deri ve Alcantara el işçiliğiyle yenileyin.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#vitrin" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl gold-btn-gradient text-obsidian font-bold text-sm sm:text-base shadow-gold-glow hover:scale-[1.02] transition">
+                        <span>Vitrindeki Araçları İncele</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    <a href="https://wa.me/905327328674?text=Merhaba%20%C3%96mer%20Bey%2C%20Manevra%20Motors%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-surface hover:bg-white/10 border border-white/15 hover:border-gold/50 text-offwhite font-semibold text-sm sm:text-base transition">
+                        <i class="fa-brands fa-whatsapp text-gold text-lg"></i>
+                        <span>Ömer Aydın ile İletişime Geç</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. GÜNCEL ARAÇ VİTRİNİ -->
+    <section id="vitrin" class="py-20 sm:py-24 bg-obsidian">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Başlık, Marka ve Kasa Tipi Filtreleri -->
+            <div class="flex flex-col gap-6 mb-10">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                    <div>
+                        <span class="text-gold text-xs font-bold tracking-[0.25em] uppercase block mb-2">Güncel Stok & Ekspertizli İlanlar</span>
+                        <h2 class="font-display text-3xl sm:text-4xl font-bold text-offwhite">
+                            Araç <span class="gold-text-gradient">Vitrini</span>
+                        </h2>
+                    </div>
+
+                    <!-- Kasa Tipi Filtreleri -->
+                    <div class="inline-flex flex-wrap gap-1.5 bg-charcoal p-1.5 rounded-xl border border-white/10 self-start lg:self-auto">
+                        <button onclick="setBodyFilter('all')" data-body="all" class="body-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition bg-gold text-obsidian">
+                            Tümü (6)
+                        </button>
+                        <button onclick="setBodyFilter('SUV')" data-body="SUV" class="body-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition text-silver hover:text-offwhite">
+                            SUV (3)
+                        </button>
+                        <button onclick="setBodyFilter('Sedan')" data-body="Sedan" class="body-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition text-silver hover:text-offwhite">
+                            Sedan (1)
+                        </button>
+                        <button onclick="setBodyFilter('Hatchback')" data-body="Hatchback" class="body-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition text-silver hover:text-offwhite">
+                            Hatchback (2)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Marka Filtreleri & Hızlı Arama -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-white/10">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="text-xs text-silver mr-1">Marka:</span>
+                        <button onclick="setBrandFilter('all')" data-brand="all" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white/15 text-gold border border-gold/40 transition">
+                            Tüm Markalar
+                        </button>
+                        <button onclick="setBrandFilter('Volvo')" data-brand="Volvo" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
+                            Volvo
+                        </button>
+                        <button onclick="setBrandFilter('Land Rover')" data-brand="Land Rover" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
+                            Land Rover
+                        </button>
+                        <button onclick="setBrandFilter('Skoda')" data-brand="Skoda" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
+                            Skoda
+                        </button>
+                        <button onclick="setBrandFilter('Fiat')" data-brand="Fiat" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
+                            Fiat
+                        </button>
+                    </div>
+
+                    <div class="relative">
+                        <i class="fa-solid fa-magnifying-glass text-silver text-xs absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                        <input type="text" id="vehicle-search" oninput="applyFilters()" placeholder="Model, plaka veya ilan no ara..."
+                               class="w-full sm:w-64 pl-9 pr-4 py-2 rounded-xl bg-charcoal border border-white/10 focus:border-gold focus:outline-none text-xs text-offwhite placeholder-silver/50">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Araç Kartları Grid -->
+            <div id="vehicle-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+            <!-- Sonuç Bulunamadı Durumu -->
+            <div id="empty-state" class="hidden text-center py-16 px-4 rounded-2xl bg-surface border border-white/10">
+                <i class="fa-solid fa-car-side text-3xl text-gold mb-3"></i>
+                <h3 class="text-lg font-bold text-offwhite mb-1">Seçilen kriterlere uygun araç bulunamadı</h3>
+                <p class="text-sm text-silver mb-4">Farklı bir marka veya kasa tipi seçerek tüm vitrini görüntüleyebilirsiniz.</p>
+                <button onclick="resetFilters()" class="px-5 py-2.5 rounded-xl gold-btn-gradient text-obsidian font-bold text-xs">
+                    Filtreleri Sıfırla
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. ÖZEL OTO DÖŞEME ATÖLYESİ -->
+    <section id="ozel-doseme" class="py-20 sm:py-24 bg-charcoal border-y border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+                <div class="max-w-2xl">
+                    <span class="text-gold text-xs font-bold tracking-[0.25em] uppercase block mb-2">Zanaatkar İç Mekan Tasarımı</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-offwhite mb-3">
+                        Özel Oto <span class="gold-text-gradient">Döşeme Atölyesi</span>
+                    </h2>
+                    <p class="text-silver text-sm sm:text-base leading-relaxed">
+                        Aracınızın fabrika kondisyonunu yenilemek veya kabinine kişiye özel prestijli bir görünüm kazandırmak için birinci sınıf Nappa deri, Alcantara ve milimetrik el işçiliğiyle hizmet veriyoruz.
+                    </p>
+                </div>
+
+                <a href="https://wa.me/905327328674?text=Merhaba%20%C3%96mer%20Bey%2C%20arac%C4%B1m%20i%C3%A7in%20%C3%B6zel%20oto%20d%C3%B6%C5%9Feme%20fiyat%20teklifi%20ve%20randevu%20almak%20istiyorum." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl gold-btn-gradient text-obsidian font-bold text-sm shadow-gold-sm hover:scale-[1.02] transition shrink-0">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Döşeme Randevusu & Fiyat Teklifi</span>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-surface border border-white/10 hover:border-gold/45 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-5 group-hover:bg-gold group-hover:text-obsidian transition">
+                        <i class="fa-solid fa-couch text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-offwhite text-lg mb-2">Deri Koltuk Kaplama & Restorasyon</h3>
+                    <p class="text-silver text-sm leading-relaxed">
+                        Hakiki Nappa ve otomotiv standartlarında suni deri seçenekleri, özel kontrast dikiş ve airbag uyumlu işçilik.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-surface border border-white/10 hover:border-gold/45 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-5 group-hover:bg-gold group-hover:text-obsidian transition">
+                        <i class="fa-solid fa-dharmachakra text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-offwhite text-lg mb-2">Direksiyon & Vites Körüğü Sarımı</h3>
+                    <p class="text-silver text-sm leading-relaxed">
+                        Yıpranmış direksiyon simitlerinin orijinal kalıbında hakiki deri veya Alcantara ile el dikişi yenilenmesi.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-surface border border-white/10 hover:border-gold/45 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-5 group-hover:bg-gold group-hover:text-obsidian transition">
+                        <i class="fa-solid fa-layer-group text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-offwhite text-lg mb-2">Tavan & Direk Döşeme Yenileme</h3>
+                    <p class="text-silver text-sm leading-relaxed">
+                        Sarkmış veya deforme olmuş tavan kumaşlarının orijinal dokusunda ya da antrasit Alcantara ile değişimi.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-surface border border-white/10 hover:border-gold/45 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-5 group-hover:bg-gold group-hover:text-obsidian transition">
+                        <i class="fa-solid fa-gem text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-offwhite text-lg mb-2">Kişiye Özel Kabin Tasarımı</h3>
+                    <p class="text-silver text-sm leading-relaxed">
+                        Kapı panelleri, orta konsol kol dayama, taban halısı ve koltuk sünger desteklerinin sıfırdan projelendirilmesi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. İLETİŞİM & KONUM -->
+    <section id="iletisim" class="py-20 sm:py-24 bg-obsidian">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="text-gold text-xs font-bold tracking-[0.25em] uppercase block mb-2">Showroom & Atölye</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-offwhite">
+                    İletişim & <span class="gold-text-gradient">Konum</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                <!-- Sol Kolon: Mağaza Bilgileri & Harita -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="p-6 sm:p-8 rounded-2xl bg-surface border border-white/10 space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-4 rounded-xl bg-charcoal border border-white/5">
+                                <span class="text-xs text-silver block mb-1">Yetkili</span>
+                                <p class="text-base font-bold text-offwhite flex items-center gap-2">
+                                    <i class="fa-solid fa-user-tie text-gold"></i>
+                                    <span>Ömer Aydın</span>
+                                </p>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-charcoal border border-white/5">
+                                <span class="text-xs text-silver block mb-1">Telefon & WhatsApp</span>
+                                <a href="tel:+905327328674" class="text-base font-bold text-offwhite hover:text-gold transition flex items-center gap-2">
+                                    <i class="fa-solid fa-phone text-gold"></i>
+                                    <span>+90 532 732 86 74</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="text-xs font-semibold text-silver uppercase tracking-wider">Adres</span>
+                                <button onclick="copyAddress()" class="text-xs px-3 py-1.5 rounded-lg bg-charcoal hover:bg-gold hover:text-obsidian border border-gold/40 text-gold-light font-semibold transition inline-flex items-center gap-1.5">
+                                    <i class="fa-regular fa-copy"></i>
+                                    <span>Adresi Kopyala</span>
+                                </button>
+                            </div>
+                            <p id="store-address" class="text-sm text-offwhite/90 leading-relaxed p-4 rounded-xl bg-charcoal border border-white/5">
+                                Yadigâr Sk. OTOMER F Blok No:40F/4, Sancaktepe, İstanbul
+                            </p>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Sancaktepe+OTOMER+Oto+Galericiler+Sitesi+F+Blok+Sancaktepe+Istanbul" 
+                               target="_blank" rel="noopener noreferrer"
+                               class="flex-1 py-3.5 px-4 rounded-xl bg-charcoal hover:bg-white/10 border border-white/15 text-offwhite font-semibold text-sm transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-diamond-turn-right text-gold"></i>
+                                <span>Yol Tarifi Al</span>
+                            </a>
+                            <a href="https://wa.me/905327328674" target="_blank" rel="noopener noreferrer"
+                               class="flex-1 py-3.5 px-4 rounded-xl gold-btn-gradient text-obsidian font-bold text-sm transition flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>WhatsApp ile Yaz</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl overflow-hidden border border-white/10 h-60 bg-charcoal">
+                        <iframe 
+                            title="Manevra Motors Sancaktepe OTOMER Konum"
+                            src="https://www.google.com/maps?q=OTOMER+Oto+Galericiler+Sitesi+Sancaktepe+Istanbul&output=embed" 
+                            class="w-full h-full border-0 dark-map-filter" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Sağ Kolon: Hızlı İletişim Formu -->
+                <div class="lg:col-span-6">
+                    <div class="p-6 sm:p-8 rounded-2xl bg-surface border border-gold/25 h-full flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display text-2xl font-bold text-offwhite mb-2">Hızlı Bilgi & Randevu Formu</h3>
+                            <p class="text-silver text-sm mb-6">
+                                İlgilendiğiniz araç, takas talebiniz veya oto döşeme işleminiz için formu doldurun; mesajınız doğrudan WhatsApp üzerinden Ömer Aydın'a iletilsin.
+                            </p>
+
+                            <form id="contact-form" class="space-y-4">
+                                <div>
+                                    <label for="form-topic" class="block text-xs font-semibold text-silver uppercase tracking-wider mb-1.5">Konu</label>
+                                    <select id="form-topic" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 focus:border-gold focus:outline-none text-offwhite text-sm">
+                                        <option value="Araç Satın Alma / İlan Bilgisi">Araç Satın Alma / İlan Bilgisi</option>
+                                        <option value="Aracımı Satmak / Takas İstiyorum">Aracımı Satmak / Takas İstiyorum</option>
+                                        <option value="Özel Oto Döşeme Fiyat Teklifi">Özel Oto Döşeme Fiyat Teklifi</option>
+                                    </select>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="form-name" class="block text-xs font-semibold text-silver uppercase tracking-wider mb-1.5">Adınız Soyadınız *</label>
+                                        <input type="text" id="form-name" required placeholder="Adınız Soyadınız" 
+                                               class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 focus:border-gold focus:outline-none text-offwhite placeholder-silver/40 text-sm">
+                                    </div>
+                                    <div>
+                                        <label for="form-phone" class="block text-xs font-semibold text-silver uppercase tracking-wider mb-1.5">Telefon Numaranız *</label>
+                                        <input type="tel" id="form-phone" required placeholder="05XX XXX XX XX" 
+                                               class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 focus:border-gold focus:outline-none text-offwhite placeholder-silver/40 text-sm">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="form-note" class="block text-xs font-semibold text-silver uppercase tracking-wider mb-1.5">Mesajınız *</label>
+                                    <textarea id="form-note" rows="4" required placeholder="Araç modeli, plakası veya döşeme talebinizi yazabilirsiniz..." 
+                                              class="w-full px-4 py-3 rounded-xl bg-charcoal border border-white/15 focus:border-gold focus:outline-none text-offwhite placeholder-silver/40 text-sm resize-none"></textarea>
+                                </div>
+
+                                <button type="submit" class="w-full py-4 px-6 rounded-xl gold-btn-gradient text-obsidian font-bold text-sm sm:text-base shadow-gold-glow hover:scale-[1.01] transition flex items-center justify-center gap-2">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span>WhatsApp ile Gönder</span>
+                                </button>
+                            </form>
+
+                            <div id="form-feedback" class="hidden mt-5 p-4 rounded-xl bg-emerald-950/60 border border-emerald-500/40 text-emerald-200 text-sm">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mr-1.5"></i>
+                                Mesajınız hazırlandı ve WhatsApp penceresi açıldı.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER -->
+    <footer class="bg-charcoal border-t border-gold/25 pt-12 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-8 border-b border-white/10">
+                <div>
+                    <span class="font-display font-bold text-xl tracking-wider text-offwhite block">
+                        MANEVRA <span class="text-gold">MOTORS</span>
+                    </span>
+                    <span class="text-xs text-silver">Yadigâr Sk. OTOMER F Blok No:40F/4, Sancaktepe, İstanbul • Ömer Aydın</span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3 text-xs text-gold-light">
+                    <span class="px-3.5 py-2 rounded-xl bg-surface border border-gold/30">
+                        Yetki Belgesi No: <strong class="text-white">3406694</strong>
+                    </span>
+                    <span class="px-3.5 py-2 rounded-xl bg-surface border border-white/10 text-silver">
+                        Sahibinden.com <strong class="text-gold-light">11 Yıllık Mağaza</strong>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-silver/70">
+                <span>© 2026 Manevra Motors — Tüm Hakları Saklıdır.</span>
+                <span>Ekspertiz Garantili İkinci El & Özel Oto Döşeme</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ARAÇ DETAY & EKSPERTİZ İNCELEME MODALI -->
+    <div id="vehicle-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-5 bg-black/85 backdrop-blur-sm">
+        <div class="relative w-full max-w-4xl rounded-2xl bg-surface border border-gold/40 shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
+            
+            <!-- Modal Üst Bar -->
+            <div class="flex items-center justify-between px-5 sm:px-6 py-4 bg-charcoal border-b border-white/10">
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <span id="modal-category" class="px-2.5 py-1 rounded bg-gold text-obsidian text-xs font-bold">SUV</span>
+                    <div class="tr-plate">
+                        <span class="tr-plate-blue">TR</span>
+                        <span id="modal-plate" class="tr-plate-text">34 CVS 229</span>
+                    </div>
+                    <span class="text-xs text-silver">İlan No: <strong id="modal-listing-no" class="text-offwhite"></strong></span>
+                </div>
+                <button onclick="closeModal()" aria-label="Kapat" class="w-9 h-9 rounded-lg bg-surface hover:bg-white/10 text-silver hover:text-offwhite flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Modal İçerik -->
+            <div class="p-5 sm:p-6 overflow-y-auto space-y-6">
+                
+                <!-- Araç Fotoğrafı & Ekspertiz Raporu Görseli Yan Yana -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+                    <div class="md:col-span-7 rounded-xl overflow-hidden bg-charcoal border border-white/10 flex flex-col">
+                        <div class="px-3.5 py-2 bg-obsidian/70 border-b border-white/5 flex items-center justify-between text-[11px] text-silver">
+                            <span><i class="fa-solid fa-camera text-gold mr-1.5"></i>Araç Görseli</span>
+                            <span id="modal-color-badge" class="text-offwhite font-medium"></span>
+                        </div>
+                        <div class="h-56 sm:h-64 bg-charcoal flex items-center justify-center overflow-hidden">
+                            <img id="modal-image" src="" alt="" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-5 rounded-xl overflow-hidden bg-charcoal border border-white/10 flex flex-col">
+                        <div class="px-3.5 py-2 bg-obsidian/70 border-b border-white/5 flex items-center justify-between text-[11px] text-silver">
+                            <span><i class="fa-solid fa-file-shield text-gold mr-1.5"></i>Ekspertiz Raporu Görseli</span>
+                            <span class="text-emerald-400 font-medium">Ağır Hasarsız</span>
+                        </div>
+                        <div class="h-56 sm:h-64 bg-white p-2 flex items-center justify-center overflow-hidden">
+                            <img id="modal-expertise-img" src="" alt="Ekspertiz Raporu" class="max-h-full w-auto object-contain">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Başlık, Fiyat & Ekspertiz Özeti -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-2xl bg-charcoal border border-white/10">
+                    <div class="space-y-1">
+                        <span id="modal-name" class="text-xs font-bold text-gold uppercase tracking-wider block"></span>
+                        <h3 id="modal-title" class="text-base sm:text-lg font-bold text-offwhite leading-snug"></h3>
+                        <p id="modal-expertise-text" class="text-xs sm:text-sm text-silver pt-1"></p>
+                    </div>
+                    <div class="shrink-0 sm:text-right">
+                        <span class="text-[11px] text-silver block">Satış Fiyatı</span>
+                        <div id="modal-price" class="font-display text-2xl sm:text-3xl font-extrabold gold-text-gradient"></div>
+                    </div>
+                </div>
+
+                <!-- Tüm Teknik Özellikler Tablosu -->
+                <div>
+                    <h4 class="text-xs font-bold text-gold uppercase tracking-wider mb-3">Teknik Özellikler</h4>
+                    <div id="modal-specs" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
+                </div>
+
+                <!-- Renkli İnteraktif Parça Bazlı Boya/Değişen Özeti -->
+                <div class="p-4 sm:p-5 rounded-2xl bg-charcoal border border-white/10">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                        <h4 class="text-xs font-bold text-gold uppercase tracking-wider">Parça Bazlı Boya & Değişen Analizi</h4>
+                        <div class="flex flex-wrap items-center gap-3 text-[11px]">
+                            <span class="inline-flex items-center gap-1.5 text-silver"><span class="w-2.5 h-2.5 rounded-sm bg-[#3F3F46]"></span> Orijinal</span>
+                            <span class="inline-flex items-center gap-1.5 text-amber-300"><span class="w-2.5 h-2.5 rounded-sm bg-[#F59E0B]"></span> Lokal Boyalı (LB)</span>
+                            <span class="inline-flex items-center gap-1.5 text-rose-400"><span class="w-2.5 h-2.5 rounded-sm bg-[#EF4444]"></span> Boyalı (B)</span>
+                            <span class="inline-flex items-center gap-1.5 text-purple-300"><span class="w-2.5 h-2.5 rounded-sm bg-[#8B5CF6]"></span> Değişen (D)</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+                        <div class="md:col-span-5 flex items-center justify-center bg-surface rounded-xl p-3 border border-white/5">
+                            <div id="modal-svg-diagram" class="w-full max-w-[240px]"></div>
+                        </div>
+                        <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="modal-parts-breakdown"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Modal Alt Aksiyonlar -->
+            <div class="px-5 sm:px-6 py-4 bg-charcoal border-t border-white/10 flex flex-col sm:flex-row gap-3">
+                <a id="modal-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer"
+                   class="flex-1 py-3.5 px-5 rounded-xl gold-btn-gradient text-obsidian font-bold text-sm transition flex items-center justify-center gap-2 shadow-gold-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Ömer Aydın'a WhatsApp'tan Sor</span>
+                </a>
+                <a href="tel:+905327328674"
+                   class="py-3.5 px-6 rounded-xl bg-surface hover:bg-white/10 border border-white/15 text-offwhite font-semibold text-sm transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-phone text-gold"></i>
+                    <span>+90 532 732 86 74</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Yüklenen gerçek görsel bulunamazsa şık SVG araç silüeti veya ekspertiz şeması yedeklemesi üretir
+        function createVehicleFallbackSvg(car) {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+                <defs>
+                    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#18181C"/>
+                        <stop offset="100%" stop-color="#0A0A0A"/>
+                    </linearGradient>
+                    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#9E7E1E"/>
+                        <stop offset="50%" stop-color="#F3E5AB"/>
+                        <stop offset="100%" stop-color="#D4AF37"/>
+                    </linearGradient>
+                </defs>
+                <rect width="900" height="560" fill="url(#bg)"/>
+                <rect x="20" y="20" width="860" height="520" rx="16" fill="none" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="1.5"/>
+                <!-- Stilize Otomobil Silüeti -->
+                <path d="M210,335 L255,260 Q315,225 460,225 Q575,225 635,265 L695,285 Q720,295 720,335 Z" fill="#232329" stroke="url(#goldLine)" stroke-width="2.5"/>
+                <circle cx="315" cy="342" r="36" fill="#0A0A0A" stroke="#D4AF37" stroke-width="4"/>
+                <circle cx="315" cy="342" r="16" fill="#27272A"/>
+                <circle cx="615" cy="342" r="36" fill="#0A0A0A" stroke="#D4AF37" stroke-width="4"/>
+                <circle cx="615" cy="342" r="16" fill="#27272A"/>
+                <text x="450" y="135" fill="#D4AF37" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="middle">MANEVRA MOTORS</text>
+                <text x="450" y="172" fill="#F4F4F6" font-family="sans-serif" font-size="23" font-weight="700" text-anchor="middle">${car.name}</text>
+                <text x="450" y="435" fill="#A1A1AA" font-family="sans-serif" font-size="16" font-weight="600" text-anchor="middle">${car.plate}  •  ${car.year}  •  ${car.price}</text>
+            </svg>`;
+            return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+        }
+
+        function createExpertiseFallbackSvg(car) {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440">
+                <rect width="600" height="440" fill="#F8FAFC"/>
+                <rect x="16" y="16" width="568" height="408" rx="12" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+                <text x="300" y="65" fill="#0F172A" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">EKSPERTİZ RAPORU ÖZETİ</text>
+                <text x="300" y="95" fill="#475569" font-family="sans-serif" font-size="14" font-weight="600" text-anchor="middle">${car.name} (${car.plate})</text>
+                <rect x="195" y="130" width="210" height="220" rx="28" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+                <text x="300" y="245" fill="#334155" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">İlan No: #${car.listingNo}</text>
+                <text x="300" y="395" fill="#059669" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">Ağır Hasar Kaydı: Hayır</text>
+            </svg>`;
+            return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+        }
+
+        // 6 Gerçek Araç Verisi (Yüklenen gerçek dosya adlarıyla)
+        // Parça kodları: 'O' = Orijinal, 'LB' = Lokal Boyalı, 'B' = Boyalı, 'D' = Değişen
+        const vehicles = [
+            {
+                id: 1,
+                brand: "Volvo",
+                name: "2015 Volvo XC60 2.0 D4 Premium",
+                title: "2015 VOLVO XC60 2.0D D4 PREMİUM CAM TAVAN DİZEL OTOMATİK FULL",
+                price: "1.850.000 TL",
+                year: "2015",
+                km: "258.000 km",
+                fuel: "Dizel",
+                gear: "Otomatik",
+                body: "SUV",
+                bodyDetail: "SUV (5 Kapı)",
+                power: "190 hp",
+                engineCc: "1969 cc",
+                color: "Siyah",
+                plate: "34 CVS 229",
+                listingNo: "1339802458",
+                heavyDamage: "Hayır",
+                expertiseSummary: "Kaput ve sağ ön çamurluk Değişen, diğer parçalar Orijinal.",
+                image: "image_ae0e8c.jpg",
+                expertiseImg: "image_1f63b7.jpg",
+                parts: {
+                    hood: "D",
+                    roof: "O",
+                    trunk: "O",
+                    frontRightFender: "D",
+                    frontRightDoor: "O",
+                    rearRightDoor: "O",
+                    rearRightFender: "O",
+                    frontLeftFender: "O",
+                    frontLeftDoor: "O",
+                    rearLeftDoor: "O",
+                    rearLeftFender: "O"
+                }
+            },
+            {
+                id: 2,
+                brand: "Land Rover",
+                name: "2005 Land Rover Range Rover Sport 2.7 TDV6 HSE",
+                title: "2005 MODEL RANGE ROVER SPORT 189 BİN KM'DE 2012 GÖRÜNÜM ORJİNAL",
+                price: "1.075.000 TL",
+                year: "2005",
+                km: "189.000 km",
+                fuel: "Dizel",
+                gear: "Otomatik",
+                body: "SUV",
+                bodyDetail: "SUV 4x4",
+                power: "190 hp",
+                engineCc: "2720 cc",
+                color: "Gümüş Gri",
+                plate: "34 AC 1200",
+                listingNo: "1333630813",
+                heavyDamage: "Hayır",
+                expertiseSummary: "Ön çamurluklar Değişen, sol arka kapı ve arka çamurluklar Lokal Boyalı.",
+                image: "image_62af4b.jpg",
+                expertiseImg: "image_f992fc.jpg",
+                parts: {
+                    hood: "O",
+                    roof: "O",
+                    trunk: "O",
+                    frontRightFender: "D",
+                    frontRightDoor: "O",
+                    rearRightDoor: "O",
+                    rearRightFender: "LB",
+                    frontLeftFender: "D",
+                    frontLeftDoor: "O",
+                    rearLeftDoor: "LB",
+                    rearLeftFender: "LB"
+                }
+            },
+            {
+                id: 3,
+                brand: "Land Rover",
+                name: "2008 Land Rover Range Rover Sport 2.7 TDV6 HSE",
+                title: "RANGE ROVER SPORT BAGAJ VAKUM ELKT DİREKSİYON EMSALSİZ TEMİZLİKTE",
+                price: "935.000 TL",
+                year: "2008",
+                km: "304.000 km",
+                fuel: "Dizel",
+                gear: "Otomatik",
+                body: "SUV",
+                bodyDetail: "SUV 4x4",
+                power: "190 hp",
+                engineCc: "2720 cc",
+                color: "Beyaz",
+                plate: "34 PNU 343",
+                listingNo: "1351633073",
+                heavyDamage: "Hayır",
+                expertiseSummary: "Kaput Boyalı, ön çamurluklar Değişen, sol arka kapı ve sol arka çamurluk Lokal Boyalı.",
+                image: "image_9ad4c9.jpg",
+                expertiseImg: "image_82ff7b.jpg",
+                parts: {
+                    hood: "B",
+                    roof: "O",
+                    trunk: "O",
+                    frontRightFender: "D",
+                    frontRightDoor: "O",
+                    rearRightDoor: "O",
+                    rearRightFender: "O",
+                    frontLeftFender: "D",
+                    frontLeftDoor: "O",
+                    rearLeftDoor: "LB",
+                    rearLeftFender: "LB"
+                }
+            },
+            {
+                id: 4,
+                brand: "Skoda",
+                name: "2023 Skoda Scala 1.0 TSI Premium",
+                title: "2023 SKODA SCALA 1.0 TSİ PREMİUM DSG - OTOMATİK TRAMERSİZ FULL",
+                price: "1.180.000 TL",
+                year: "2023",
+                km: "147.000 km",
+                fuel: "Benzin",
+                gear: "Otomatik DSG",
+                body: "Hatchback",
+                bodyDetail: "Hatchback (5 Kapı)",
+                power: "110 hp",
+                engineCc: "999 cc",
+                color: "Gümüş Gri",
+                plate: "34 HDZ 985",
+                listingNo: "1351671374",
+                heavyDamage: "Hayır",
+                expertiseSummary: "Kaput ve sağ ön çamurluk Değişen, diğer parçalar Orijinal.",
+                image: "image_621386.jpg",
+                expertiseImg: "image_bdb540.jpg",
+                parts: {
+                    hood: "D",
+                    roof: "O",
+                    trunk: "O",
+                    frontRightFender: "D",
+                    frontRightDoor: "O",
+                    rearRightDoor: "O",
+                    rearRightFender: "O",
+                    frontLeftFender: "O",
+                    frontLeftDoor: "O",
+                    rearLeftDoor: "O",
+                    rearLeftFender: "O"
+                }
+            },
+            {
+                id: 5,
+                brand: "Skoda",
+                name: "2021 Skoda Fabia 1.0 TSI Premium",
+                title: "2021 SKODA FABİA 1.0 TSİ OTOMATİK DSG FULL YETKİLİ SERVİS BAKIMLI",
+                price: "975.000 TL",
+                year: "2021",
+                km: "Belirtilmemiş",
+                fuel: "Benzin",
+                gear: "Otomatik DSG",
+                body: "Hatchback",
+                bodyDetail: "Hatchback (5 Kapı)",
+                power: "95 hp",
+                engineCc: "999 cc",
+                color: "Mavi",
+                plate: "34 DZT 501",
+                listingNo: "1353159396",
+                heavyDamage: "Hayır",
+                expertiseSummary: "Sağ ön kapı ve sağ ön çamurluk Değişen; sağ arka kapı, sağ arka çamurluk, bagaj kapağı ve sol arka çamurluk Boyalı.",
+                image: "image_27779b.jpg",
+                expertiseImg: "image_351777.jpg",
+                parts: {
+                    hood: "O",
+                    roof: "O",
+                    trunk: "B",
+                    frontRightFender: "D",
+                    frontRightDoor: "D",
+                    rearRightDoor: "B",
+                    rearRightFender: "B",
+                    frontLeftFender: "O",
+                    frontLeftDoor: "O",
+                    rearLeftDoor: "O",
+                    rearLeftFender: "B"
+                }
+            },
+            {
+                id: 6,
+                brand: "Fiat",
+                name: "2020 Fiat Egea 1.3 Multijet Easy",
+                title: "2020 FİAT EGEA 1.3 MULTİJET YENİ BAKIMLI 4 LASTİK SIFIR MASRAFSIZ",
+                price: "735.000 TL",
+                year: "2020",
+                km: "185.000 km",
+                fuel: "Dizel",
+                gear: "Manuel",
+                body: "Sedan",
+                bodyDetail: "Sedan (Önden Çekiş)",
+                power: "95 hp",
+                engineCc: "1248 cc",
+                color: "Beyaz",
+                plate: "34 DBC 805",
+                listingNo: "1353330822",
+                heavyDamage: "Hayır",
+                expertiseSummary: "Kaput ve sağ ön çamurluk Değişen, bagaj kapağı Lokal Boyalı.",
+                image: "image_6eb8c8.jpg",
+                expertiseImg: "image_eac0ce.jpg",
+                parts: {
+                    hood: "D",
+                    roof: "O",
+                    trunk: "LB",
+                    frontRightFender: "D",
+                    frontRightDoor: "O",
+                    rearRightDoor: "O",
+                    rearRightFender: "O",
+                    frontLeftFender: "O",
+                    frontLeftDoor: "O",
+                    rearLeftDoor: "O",
+                    rearLeftFender: "O"
+                }
+            }
+        ];
+
+        let currentBodyFilter = 'all';
+        let currentBrandFilter = 'all';
+
+        // Araç Kartlarını Ekrana Çizme
+        function renderVehicles(list) {
+            const grid = document.getElementById('vehicle-grid');
+            const emptyState = document.getElementById('empty-state');
+            grid.innerHTML = '';
+
+            if (list.length === 0) {
+                emptyState.classList.remove('hidden');
+                return;
+            }
+            emptyState.classList.add('hidden');
+
+            list.forEach(car => {
+                const fallbackUrl = createVehicleFallbackSvg(car);
+                const card = document.createElement('article');
+                card.className = 'group rounded-2xl bg-surface border border-white/10 hover:border-gold/55 overflow-hidden transition-all duration-300 flex flex-col justify-between shadow-lg';
+
+                card.innerHTML = `
+                    <div>
+                        <div class="relative h-56 overflow-hidden bg-charcoal cursor-pointer" onclick="openModal(${car.id})">
+                            <img src="${car.image}" 
+                                 onerror="this.onerror=null;this.src='${fallbackUrl}';"
+                                 alt="${car.name}" 
+                                 class="w-full h-full object-cover opacity-95 group-hover:scale-105 group-hover:opacity-100 transition-all duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-black/45"></div>
+
+                            <!-- Üst Sol: Kasa Tipi & Plaka -->
+                            <div class="absolute top-3 left-3 flex items-center gap-2">
+                                <span class="px-2.5 py-1 rounded-md bg-obsidian/90 border border-gold/40 text-gold text-xs font-bold">
+                                    ${car.body}
+                                </span>
+                                <div class="tr-plate shadow">
+                                    <span class="tr-plate-blue">TR</span>
+                                    <span class="tr-plate-text">${car.plate}</span>
+                                </div>
+                            </div>
+
+                            <!-- Üst Sağ: İlan No -->
+                            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-md bg-obsidian/90 text-silver text-[11px] font-medium border border-white/10">
+                                #${car.listingNo}
+                            </span>
+
+                            <!-- Alt: Fiyat & Ekspertiz Rozeti -->
+                            <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
+                                <span class="font-display text-xl sm:text-2xl font-extrabold text-white drop-shadow">
+                                    ${car.price}
+                                </span>
+                                <span class="text-[11px] px-2.5 py-0.5 rounded bg-emerald-950/90 border border-emerald-500/40 text-emerald-300 font-semibold">
+                                    <i class="fa-solid fa-check-circle mr-1"></i>Ekspertizli
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-5 sm:p-6">
+                            <div class="flex items-center justify-between text-xs text-gold font-semibold uppercase tracking-wider mb-1">
+                                <span>${car.name}</span>
+                                <span class="text-silver font-normal">${car.color}</span>
+                            </div>
+
+                            <h3 onclick="openModal(${car.id})" class="text-sm sm:text-base font-bold text-offwhite group-hover:text-gold transition cursor-pointer line-clamp-2 min-h-[2.75rem] mb-4">
+                                ${car.title}
+                            </h3>
+
+                            <!-- 3'lü Hızlı Bilgi Kutusu -->
+                            <div class="grid grid-cols-3 gap-2 text-xs bg-charcoal p-3 rounded-xl border border-white/5 mb-3">
+                                <div>
+                                    <span class="text-silver block text-[11px]">Yıl / KM</span>
+                                    <strong class="text-offwhite">${car.year} • ${car.km === 'Belirtilmemiş' ? '-' : car.km.replace(' km', '')}</strong>
+                                </div>
+                                <div class="border-x border-white/10 px-2">
+                                    <span class="text-silver block text-[11px]">Yakıt / Vites</span>
+                                    <strong class="text-offwhite">${car.fuel} / ${car.gear.split(' ')[0]}</strong>
+                                </div>
+                                <div class="pl-1">
+                                    <span class="text-silver block text-[11px]">Motor</span>
+                                    <strong class="text-offwhite">${car.power}</strong>
+                                </div>
+                            </div>
+
+                            <!-- Ekspertiz Kısa Özet -->
+                            <p class="text-xs text-silver line-clamp-2 leading-relaxed">
+                                <i class="fa-solid fa-shield-halved text-gold mr-1"></i>
+                                ${car.expertiseSummary}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 sm:px-6 pb-6 flex gap-2.5">
+                        <button onclick="openModal(${car.id})" 
+                                class="flex-1 py-3 px-4 rounded-xl bg-charcoal hover:bg-gold hover:text-obsidian border border-gold/45 text-gold-light font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <span>Ekspertiz & Detay</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </button>
+                        <a href="https://wa.me/905327328674?text=${encodeURIComponent(`Merhaba Ömer Bey, Manevra Motors sitesindeki "${car.name}" (${car.plate} - İlan No: ${car.listingNo}) aracınız hakkında bilgi almak istiyorum.`)}"
+                           target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ile Sor"
+                           class="py-3 px-4 rounded-xl bg-charcoal hover:bg-emerald-600 border border-white/10 hover:border-emerald-500 text-offwhite transition flex items-center justify-center">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                        </a>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Kasa Tipi, Marka ve Arama Filtreleri
+        function setBodyFilter(category) {
+            currentBodyFilter = category;
+            document.querySelectorAll('.body-filter-btn').forEach(btn => {
+                if (btn.getAttribute('data-body') === category) {
+                    btn.className = 'body-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition bg-gold text-obsidian';
+                } else {
+                    btn.className = 'body-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition text-silver hover:text-offwhite';
+                }
+            });
+            applyFilters();
+        }
+
+        function setBrandFilter(brand) {
+            currentBrandFilter = brand;
+            document.querySelectorAll('.brand-filter-btn').forEach(btn => {
+                if (btn.getAttribute('data-brand') === brand) {
+                    btn.className = 'brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white/15 text-gold border border-gold/40 transition';
+                } else {
+                    btn.className = 'brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition';
+                }
+            });
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const query = document.getElementById('vehicle-search').value.toLowerCase().trim();
+            const filtered = vehicles.filter(car => {
+                const matchesBody = currentBodyFilter === 'all' || car.body === currentBodyFilter;
+                const matchesBrand = currentBrandFilter === 'all' || car.brand === currentBrandFilter;
+                const matchesSearch = !query || 
+                    car.name.toLowerCase().includes(query) ||
+                    car.title.toLowerCase().includes(query) ||
+                    car.plate.toLowerCase().includes(query) ||
+                    car.listingNo.includes(query) ||
+                    car.color.toLowerCase().includes(query);
+                return matchesBody && matchesBrand && matchesSearch;
+            });
+            renderVehicles(filtered);
+        }
+
+        function resetFilters() {
+            document.getElementById('vehicle-search').value = '';
+            setBodyFilter('all');
+            setBrandFilter('all');
+        }
+
+        // İnteraktif Kuşbakışı Araç Boya/Değişen SVG Üretici
+        function buildExpertiseSvg(parts) {
+            const colorMap = {
+                O:  { fill: '#3F3F46', stroke: '#71717A', label: '' },
+                LB: { fill: '#F59E0B', stroke: '#FCD34D', label: 'LB' },
+                B:  { fill: '#EF4444', stroke: '#FCA5A5', label: 'B' },
+                D:  { fill: '#8B5CF6', stroke: '#C4B5FD', label: 'D' }
+            };
+
+            const c = (key) => colorMap[parts[key]] || colorMap.O;
+
+            return `
+            <svg viewBox="0 0 260 220" class="w-full h-auto select-none">
+                <!-- ÜST GÖRÜNÜM -->
+                <g transform="translate(82, 12)">
+                    <path d="M16,14 Q48,4 80,14 L76,56 L20,56 Z" fill="${c('hood').fill}" stroke="${c('hood').stroke}" stroke-width="1.5"/>
+                    <text x="48" y="39" fill="#FFF" font-size="11" font-weight="700" text-anchor="middle">${c('hood').label}</text>
+
+                    <path d="M21,59 L75,59 L71,78 L25,78 Z" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+
+                    <rect x="24" y="81" width="48" height="54" rx="6" fill="${c('roof').fill}" stroke="${c('roof').stroke}" stroke-width="1.5"/>
+                    <text x="48" y="112" fill="#FFF" font-size="11" font-weight="700" text-anchor="middle">${c('roof').label}</text>
+
+                    <path d="M25,138 L71,138 L75,155 L21,155 Z" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+
+                    <path d="M20,158 L76,158 L80,188 Q48,196 16,188 Z" fill="${c('trunk').fill}" stroke="${c('trunk').stroke}" stroke-width="1.5"/>
+                    <text x="48" y="178" fill="#FFF" font-size="11" font-weight="700" text-anchor="middle">${c('trunk').label}</text>
+                </g>
+
+                <!-- SOL YAN PROFİL -->
+                <g transform="translate(10, 18)">
+                    <text x="28" y="8" fill="#A1A1AA" font-size="9" font-weight="600" text-anchor="middle">SOL YAN</text>
+                    <rect x="10" y="16" width="36" height="38" rx="6" fill="${c('frontLeftFender').fill}" stroke="${c('frontLeftFender').stroke}" stroke-width="1.5"/>
+                    <text x="28" y="39" fill="#FFF" font-size="10" font-weight="700" text-anchor="middle">${c('frontLeftFender').label}</text>
+
+                    <rect x="10" y="57" width="36" height="44" rx="4" fill="${c('frontLeftDoor').fill}" stroke="${c('frontLeftDoor').stroke}" stroke-width="1.5"/>
+                    <text x="28" y="83" fill="#FFF" font-size="10" font-weight="700" text-anchor="middle">${c('frontLeftDoor').label}</text>
+
+                    <rect x="10" y="104" width="36" height="42" rx="4" fill="${c('rearLeftDoor').fill}" stroke="${c('rearLeftDoor').stroke}" stroke-width="1.5"/>
+                    <text x="28" y="129" fill="#FFF" font-size="10" font-weight="700" text-anchor="middle">${c('rearLeftDoor').label}</text>
+
+                    <rect x="10" y="149" width="36" height="38" rx="6" fill="${c('rearLeftFender').fill}" stroke="${c('rearLeftFender').stroke}" stroke-width="1.5"/>
+                    <text x="28" y="172" fill="#FFF" font-size="10" font-weight="700" text-anchor="middle">${c('rearLeftFender').label}</text>
+                </g>
+
+                <!-- SAĞ YAN PROFİL -->
+                <g transform="translate(194, 18)">
+                    <text x="28" y="8" fill="#A1A1AA" font-size="9" font-weight="600" text-anchor="middle">SAĞ YAN</text>
+                    <rect x="10" y="16" width="36" height="38" rx="6" fill="${c('frontRightFender').fill}" stroke="${c('frontRightFender').stroke}" stroke-width="1.5"/>
+                    <text x="28" y="39" fill="#FFF" font-size="10" font-weight="700" text-anchor="middle">${c('frontRightFender').label}</text>
+
+                    <rect x="10" y="57" width="36" height="44" rx="4" fill="${c('frontRightDoor').fill}" stroke="${c('frontRightDoor').stroke}" stroke-width="1.5"/>
+                    <text x="28" y="83" fill="#FFF" font-size="10" font-weight="700" text-anchor="middle">${c('frontRightDoor').label}</text>
+
+                    <rect x="10" y="104" width="36" height="42" rx="4" fill="${c('rearRightDoor').fill}" stroke="${c('rearRightDoor').stroke}" stroke-width="1.5"/>
+                    <text x="28" y="129" fill="#FFF" font-size="10" font-weight="700" text-anchor="middle">${c('rearRightDoor').label}</text>
+
+                    <rect x="10" y="149" width="36" height="38" rx="6" fill="${c('rearRightFender').fill}" stroke="${c('rearRightFender').stroke}" stroke-width="1.5"/>
+                    <text x="28" y="172" fill="#FFF" font-size="10" font-weight="700" text-anchor="middle">${c('rearRightFender').label}</text>
+                </g>
+            </svg>`;
+        }
+
+        // Parça Durum Özeti Listesi Oluşturma
+        function buildPartsBreakdown(parts) {
+            const partNames = {
+                hood: "Motor Kaputu",
+                roof: "Tavan",
+                trunk: "Bagaj Kapağı",
+                frontRightFender: "Sağ Ön Çamurluk",
+                frontRightDoor: "Sağ Ön Kapı",
+                rearRightDoor: "Sağ Arka Kapı",
+                rearRightFender: "Sağ Arka Çamurluk",
+                frontLeftFender: "Sol Ön Çamurluk",
+                frontLeftDoor: "Sol Ön Kapı",
+                rearLeftDoor: "Sol Arka Kapı",
+                rearLeftFender: "Sol Arka Çamurluk"
+            };
+
+            const changed = [];
+            const painted = [];
+            const localPainted = [];
+
+            Object.entries(parts).forEach(([key, status]) => {
+                if (status === 'D') changed.push(partNames[key]);
+                if (status === 'B') painted.push(partNames[key]);
+                if (status === 'LB') localPainted.push(partNames[key]);
+            });
+
+            return `
+                <div class="p-3 rounded-xl bg-surface border border-purple-500/35">
+                    <span class="text-[11px] font-bold text-purple-300 uppercase block mb-1">Değişen (D)</span>
+                    <p class="text-xs text-offwhite">${changed.length ? changed.join(', ') : 'Değişen parça yok'}</p>
+                </div>
+                <div class="p-3 rounded-xl bg-surface border border-rose-500/35">
+                    <span class="text-[11px] font-bold text-rose-300 uppercase block mb-1">Boyalı (B)</span>
+                    <p class="text-xs text-offwhite">${painted.length ? painted.join(', ') : 'Boyalı parça yok'}</p>
+                </div>
+                <div class="p-3 rounded-xl bg-surface border border-amber-500/35">
+                    <span class="text-[11px] font-bold text-amber-300 uppercase block mb-1">Lokal Boyalı (LB)</span>
+                    <p class="text-xs text-offwhite">${localPainted.length ? localPainted.join(', ') : 'Lokal boyalı parça yok'}</p>
+                </div>
+                <div class="p-3 rounded-xl bg-surface border border-emerald-500/35">
+                    <span class="text-[11px] font-bold text-emerald-300 uppercase block mb-1">Orijinal Parçalar</span>
+                    <p class="text-xs text-offwhite">Tavan ve belirtilmeyen tüm gövde parçaları Orijinaldir.</p>
+                </div>
+            `;
+        }
+
+        // Modal Aç / Kapat
+        const modal = document.getElementById('vehicle-modal');
+
+        function openModal(id) {
+            const car = vehicles.find(v => v.id === id);
+            if (!car) return;
+
+            document.getElementById('modal-category').textContent = car.body;
+            document.getElementById('modal-plate').textContent = car.plate;
+            document.getElementById('modal-listing-no').textContent = car.listingNo;
+            document.getElementById('modal-color-badge').textContent = car.color;
+            document.getElementById('modal-name').textContent = car.name;
+            document.getElementById('modal-title').textContent = car.title;
+            document.getElementById('modal-price').textContent = car.price;
+            document.getElementById('modal-expertise-text').textContent = car.expertiseSummary;
+
+            const modalImg = document.getElementById('modal-image');
+            modalImg.src = car.image;
+            modalImg.alt = car.name;
+            modalImg.onerror = function() {
+                this.onerror = null;
+                this.src = createVehicleFallbackSvg(car);
+            };
+
+            const expImg = document.getElementById('modal-expertise-img');
+            expImg.src = car.expertiseImg;
+            expImg.alt = `${car.name} Ekspertiz Raporu`;
+            expImg.onerror = function() {
+                this.onerror = null;
+                this.src = createExpertiseFallbackSvg(car);
+            };
+
+            const specs = [
+                { label: 'Model Yılı', value: car.year },
+                { label: 'Kilometre', value: car.km },
+                { label: 'Yakıt Tipi', value: car.fuel },
+                { label: 'Vites', value: car.gear },
+                { label: 'Kasa / Çekiş', value: car.bodyDetail },
+                { label: 'Motor Gücü / Hacim', value: `${car.power} (${car.engineCc})` },
+                { label: 'Renk', value: car.color },
+                { label: 'Ağır Hasar Kaydı', value: car.heavyDamage }
+            ];
+
+            document.getElementById('modal-specs').innerHTML = specs.map(s => `
+                <div class="p-3 rounded-xl bg-charcoal border border-white/5">
+                    <span class="text-[11px] text-silver block mb-0.5">${s.label}</span>
+                    <strong class="text-xs sm:text-sm text-offwhite">${s.value}</strong>
+                </div>
+            `).join('');
+
+            document.getElementById('modal-svg-diagram').innerHTML = buildExpertiseSvg(car.parts);
+            document.getElementById('modal-parts-breakdown').innerHTML = buildPartsBreakdown(car.parts);
+
+            const waMessage = `Merhaba Ömer Bey, Manevra Motors web sitesindeki "${car.name}" (Plaka: ${car.plate}, İlan No: ${car.listingNo} - ${car.price}) aracınız hakkında bilgi almak istiyorum.`;
+            document.getElementById('modal-whatsapp-btn').href = `https://wa.me/905327328674?text=${encodeURIComponent(waMessage)}`;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+        });
+
+        // Mobil Menü
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const hidden = mobileMenu.classList.toggle('hidden');
+            menuIcon.className = hidden ? 'fa-solid fa-bars text-lg' : 'fa-solid fa-xmark text-lg';
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = 'fa-solid fa-bars text-lg';
+            });
+        });
+
+        // Toast Bildirim
+        function showToast(msg) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = 'pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl bg-surface border border-gold text-offwhite text-sm font-medium shadow-2xl transition-all duration-300';
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-gold"></i><span>${msg}</span>`;
+            container.appendChild(toast);
+            setTimeout(() => toast.remove(), 3200);
+        }
+
+        // Adres Kopyalama
+        function copyAddress() {
+            const text = document.getElementById('store-address').innerText.trim();
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.left = '-9999px';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast('Mağaza adresi panoya kopyalandı.');
+            } catch (e) {
+                showToast('Adres metnini seçerek kopyalayabilirsiniz.');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // İletişim Formu -> WhatsApp Yönlendirme
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const topic = document.getElementById('form-topic').value;
+            const name = document.getElementById('form-name').value.trim();
+            const phone = document.getElementById('form-phone').value.trim();
+            const note = document.getElementById('form-note').value.trim();
+
+            const text = `Merhaba Ömer Bey, Manevra Motors web sitesinden ulaşıyorum.\n• Konu: ${topic}\n• Ad Soyad: ${name}\n• Telefon: ${phone}\n• Mesaj: ${note}`;
+            const waUrl = `https://wa.me/905327328674?text=${encodeURIComponent(text)}`;
+
+            document.getElementById('form-feedback').classList.remove('hidden');
+            showToast('WhatsApp mesajı hazırlandı!');
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+
+        // Başlangıç Yüklemesi
+        renderVehicles(vehicles);
+    </script>
+</body>
+</html>
