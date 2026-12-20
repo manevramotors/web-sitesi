@@ -226,10 +226,10 @@
                             Tümü (6)
                         </button>
                         <button onclick="setBodyFilter('SUV')" data-body="SUV" class="body-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition text-silver hover:text-offwhite">
-                            SUV (3)
+                            SUV (0)
                         </button>
                         <button onclick="setBodyFilter('Sedan')" data-body="Sedan" class="body-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition text-silver hover:text-offwhite">
-                            Sedan (1)
+                            Sedan (4)
                         </button>
                         <button onclick="setBodyFilter('Hatchback')" data-body="Hatchback" class="body-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition text-silver hover:text-offwhite">
                             Hatchback (2)
@@ -244,17 +244,17 @@
                         <button onclick="setBrandFilter('all')" data-brand="all" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-white/15 text-gold border border-gold/40 transition">
                             Tüm Markalar
                         </button>
-                        <button onclick="setBrandFilter('Volvo')" data-brand="Volvo" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
-                            Volvo
-                        </button>
-                        <button onclick="setBrandFilter('Land Rover')" data-brand="Land Rover" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
-                            Land Rover
+                        <button onclick="setBrandFilter('Mercedes-Benz')" data-brand="Mercedes-Benz" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
+                            Mercedes-Benz
                         </button>
                         <button onclick="setBrandFilter('Skoda')" data-brand="Skoda" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
                             Skoda
                         </button>
                         <button onclick="setBrandFilter('Fiat')" data-brand="Fiat" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
                             Fiat
+                        </button>
+                        <button onclick="setBrandFilter('Renault')" data-brand="Renault" class="brand-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-charcoal text-silver hover:text-offwhite border border-white/10 transition">
+                            Renault
                         </button>
                     </div>
 
@@ -511,10 +511,10 @@
             <!-- Modal Üst Bar -->
             <div class="flex items-center justify-between px-5 sm:px-6 py-4 bg-charcoal border-b border-white/10">
                 <div class="flex flex-wrap items-center gap-2.5">
-                    <span id="modal-category" class="px-2.5 py-1 rounded bg-gold text-obsidian text-xs font-bold">SUV</span>
+                    <span id="modal-category" class="px-2.5 py-1 rounded bg-gold text-obsidian text-xs font-bold">Sedan</span>
                     <div class="tr-plate">
                         <span class="tr-plate-blue">TR</span>
-                        <span id="modal-plate" class="tr-plate-text">34 CVS 229</span>
+                        <span id="modal-plate" class="tr-plate-text">34 DBC 805</span>
                     </div>
                     <span class="text-xs text-silver">İlan No: <strong id="modal-listing-no" class="text-offwhite"></strong></span>
                 </div>
@@ -608,7 +608,6 @@
 
     <!-- JAVASCRIPT -->
     <script>
-        // Yüklenen gerçek görsel bulunamazsa şık SVG araç silüeti veya ekspertiz şeması yedeklemesi üretir
         function createVehicleFallbackSvg(car) {
             const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
                 <defs>
@@ -624,7 +623,6 @@
                 </defs>
                 <rect width="900" height="560" fill="url(#bg)"/>
                 <rect x="20" y="20" width="860" height="520" rx="16" fill="none" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="1.5"/>
-                <!-- Stilize Otomobil Silüeti -->
                 <path d="M210,335 L255,260 Q315,225 460,225 Q575,225 635,265 L695,285 Q720,295 720,335 Z" fill="#232329" stroke="url(#goldLine)" stroke-width="2.5"/>
                 <circle cx="315" cy="342" r="36" fill="#0A0A0A" stroke="#D4AF37" stroke-width="4"/>
                 <circle cx="315" cy="342" r="16" fill="#27272A"/>
@@ -650,114 +648,7 @@
             return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
         }
 
-        // 6 Gerçek Araç Verisi (Yüklenen gerçek dosya adlarıyla)
-        // Parça kodları: 'O' = Orijinal, 'LB' = Lokal Boyalı, 'B' = Boyalı, 'D' = Değişen
         const vehicles = [
-            {
-                id: 1,
-                brand: "Volvo",
-                name: "2015 Volvo XC60 2.0 D4 Premium",
-                title: "2015 VOLVO XC60 2.0D D4 PREMİUM CAM TAVAN DİZEL OTOMATİK FULL",
-                price: "1.850.000 TL",
-                year: "2015",
-                km: "258.000 km",
-                fuel: "Dizel",
-                gear: "Otomatik",
-                body: "SUV",
-                bodyDetail: "SUV (5 Kapı)",
-                power: "190 hp",
-                engineCc: "1969 cc",
-                color: "Siyah",
-                plate: "34 CVS 229",
-                listingNo: "1339802458",
-                heavyDamage: "Hayır",
-                expertiseSummary: "Kaput ve sağ ön çamurluk Değişen, diğer parçalar Orijinal.",
-                image: "image_aele8c.jpeg",
-                expertiseImg: "image_1f63b7.jpeg",
-                parts: {
-                    hood: "D",
-                    roof: "O",
-                    trunk: "O",
-                    frontRightFender: "D",
-                    frontRightDoor: "O",
-                    rearRightDoor: "O",
-                    rearRightFender: "O",
-                    frontLeftFender: "O",
-                    frontLeftDoor: "O",
-                    rearLeftDoor: "O",
-                    rearLeftFender: "O"
-                }
-            },
-            {
-                id: 2,
-                brand: "Land Rover",
-                name: "2005 Land Rover Range Rover Sport 2.7 TDV6 HSE",
-                title: "2005 MODEL RANGE ROVER SPORT 189 BİN KM'DE 2012 GÖRÜNÜM ORJİNAL",
-                price: "1.075.000 TL",
-                year: "2005",
-                km: "189.000 km",
-                fuel: "Dizel",
-                gear: "Otomatik",
-                body: "SUV",
-                bodyDetail: "SUV 4x4",
-                power: "190 hp",
-                engineCc: "2720 cc",
-                color: "Gümüş Gri",
-                plate: "34 AC 1200",
-                listingNo: "1333630813",
-                heavyDamage: "Hayır",
-                expertiseSummary: "Ön çamurluklar Değişen, sol arka kapı ve arka çamurluklar Lokal Boyalı.",
-                image: "image_62af4b.jpg.jpeg",
-                expertiseImg: "image_f992fc.jpeg",
-                parts: {
-                    hood: "O",
-                    roof: "O",
-                    trunk: "O",
-                    frontRightFender: "D",
-                    frontRightDoor: "O",
-                    rearRightDoor: "O",
-                    rearRightFender: "LB",
-                    frontLeftFender: "D",
-                    frontLeftDoor: "O",
-                    rearLeftDoor: "LB",
-                    rearLeftFender: "LB"
-                }
-            },
-            {
-                id: 3,
-                brand: "Land Rover",
-                name: "2008 Land Rover Range Rover Sport 2.7 TDV6 HSE",
-                title: "RANGE ROVER SPORT BAGAJ VAKUM ELKT DİREKSİYON EMSALSİZ TEMİZLİKTE",
-                price: "935.000 TL",
-                year: "2008",
-                km: "304.000 km",
-                fuel: "Dizel",
-                gear: "Otomatik",
-                body: "SUV",
-                bodyDetail: "SUV 4x4",
-                power: "190 hp",
-                engineCc: "2720 cc",
-                color: "Beyaz",
-                plate: "34 PNU 343",
-                listingNo: "1351633073",
-                heavyDamage: "Hayır",
-                expertiseSummary: "Kaput Boyalı, ön çamurluklar Değişen, sol arka kapı ve sol arka çamurluk Lokal Boyalı.",
-                image: "image_9ad4c9.jpeg",
-                expertiseImg: "image_82ff7b.jpeg",
-                parts: {
-                    hood: "B",
-                    roof: "O",
-                    trunk: "O",
-                    frontRightFender: "D",
-                    frontRightDoor: "O",
-                    rearRightDoor: "O",
-                    rearRightFender: "O",
-                    frontLeftFender: "D",
-                    frontLeftDoor: "O",
-                    rearLeftDoor: "LB",
-                    rearLeftFender: "LB"
-                }
-            },
             {
                 id: 4,
                 brand: "Skoda",
@@ -862,13 +753,117 @@
                     rearLeftDoor: "O",
                     rearLeftFender: "O"
                 }
+            },
+            {
+                id: 7,
+                brand: "Renault",
+                name: "2016 Renault Symbol 1.5 DCI Joy",
+                title: "2016 SYMBOL 1.5 DCI 90'LIK YOKUŞ KALKIŞ DESTEĞİ BAKIMLI EMSALSİZ",
+                price: "455.000 TL",
+                year: "2016",
+                km: "362.500 km",
+                fuel: "Dizel",
+                gear: "Manuel",
+                body: "Sedan",
+                bodyDetail: "Sedan (Önden Çekiş)",
+                power: "90 hp",
+                engineCc: "1461 cc",
+                color: "Beyaz",
+                plate: "34 PL 3156",
+                listingNo: "1357366516",
+                heavyDamage: "Hayır",
+                expertiseSummary: "Motor kaputu Boyalı; sol ön çamurluk ve sol ön kapı Değişen.",
+                image: "image_0f09b7.jpg",
+                expertiseImg: "image_df9cb3.jpg",
+                parts: {
+                    hood: "B",
+                    roof: "O",
+                    trunk: "O",
+                    frontRightFender: "O",
+                    frontRightDoor: "O",
+                    rearRightDoor: "O",
+                    rearRightFender: "O",
+                    frontLeftFender: "D",
+                    frontLeftDoor: "D",
+                    rearLeftDoor: "O",
+                    rearLeftFender: "O"
+                }
+            },
+            {
+                id: 8,
+                brand: "Mercedes-Benz",
+                name: "1998 Mercedes-Benz E 200 Komp. Avantgarde",
+                title: "MERCEDES-BENZ 1998 E200 KOMPRESSOR AVANTGARDE 186 HP OTOMATİK",
+                price: "825.000 TL",
+                year: "1998",
+                km: "321.500 km",
+                fuel: "Benzin",
+                gear: "Otomatik",
+                body: "Sedan",
+                bodyDetail: "Sedan (Arkadan İtiş)",
+                power: "186 hp",
+                engineCc: "1998 cc",
+                color: "Beyaz",
+                plate: "34 FUV 066",
+                listingNo: "1357367297",
+                heavyDamage: "Hayır",
+                expertiseSummary: "Motor kaputu ve sağ ön çamurluk Değişen; tavan, bagaj ve yan paneller Boyalı.",
+                image: "image_79d567.jpg",
+                expertiseImg: "image_532744.jpg",
+                parts: {
+                    hood: "D",
+                    roof: "B",
+                    trunk: "B",
+                    frontRightFender: "D",
+                    frontRightDoor: "B",
+                    rearRightDoor: "B",
+                    rearRightFender: "B",
+                    frontLeftFender: "B",
+                    frontLeftDoor: "B",
+                    rearLeftDoor: "B",
+                    rearLeftFender: "B"
+                }
+            },
+            {
+                id: 9,
+                brand: "Fiat",
+                name: "2019 Fiat Egea 1.3 Multijet Easy",
+                title: "2019 EGEA EASY 1.3 DİZEL YENİ BAKIMLI 4 LASTİK SIFIR MASRAFSIZ",
+                price: "672.500 TL",
+                year: "2019",
+                km: "182.500 km",
+                fuel: "Dizel",
+                gear: "Manuel",
+                body: "Sedan",
+                bodyDetail: "Sedan (Önden Çekiş)",
+                power: "95 hp",
+                engineCc: "1248 cc",
+                color: "Beyaz",
+                plate: "34 RPB 812",
+                listingNo: "1357375712",
+                heavyDamage: "Hayır",
+                expertiseSummary: "Sol ön çamurluk ve sol arka kapı Değişen; sol arka çamurluk ve sağ arka çamurluk Lokal Boyalı.",
+                image: "image_20d733.jpg",
+                expertiseImg: "image_016e79.jpg",
+                parts: {
+                    hood: "O",
+                    roof: "O",
+                    trunk: "O",
+                    frontRightFender: "O",
+                    frontRightDoor: "O",
+                    rearRightDoor: "O",
+                    rearRightFender: "LB",
+                    frontLeftFender: "D",
+                    frontLeftDoor: "O",
+                    rearLeftDoor: "D",
+                    rearLeftFender: "LB"
+                }
             }
         ];
 
         let currentBodyFilter = 'all';
         let currentBrandFilter = 'all';
 
-        // Araç Kartlarını Ekrana Çizme
         function renderVehicles(list) {
             const grid = document.getElementById('vehicle-grid');
             const emptyState = document.getElementById('empty-state');
@@ -894,7 +889,6 @@
                                  class="w-full h-full object-cover opacity-95 group-hover:scale-105 group-hover:opacity-100 transition-all duration-500">
                             <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-black/45"></div>
 
-                            <!-- Üst Sol: Kasa Tipi & Plaka -->
                             <div class="absolute top-3 left-3 flex items-center gap-2">
                                 <span class="px-2.5 py-1 rounded-md bg-obsidian/90 border border-gold/40 text-gold text-xs font-bold">
                                     ${car.body}
@@ -905,12 +899,10 @@
                                 </div>
                             </div>
 
-                            <!-- Üst Sağ: İlan No -->
                             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-md bg-obsidian/90 text-silver text-[11px] font-medium border border-white/10">
                                 #${car.listingNo}
                             </span>
 
-                            <!-- Alt: Fiyat & Ekspertiz Rozeti -->
                             <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
                                 <span class="font-display text-xl sm:text-2xl font-extrabold text-white drop-shadow">
                                     ${car.price}
@@ -931,7 +923,6 @@
                                 ${car.title}
                             </h3>
 
-                            <!-- 3'lü Hızlı Bilgi Kutusu -->
                             <div class="grid grid-cols-3 gap-2 text-xs bg-charcoal p-3 rounded-xl border border-white/5 mb-3">
                                 <div>
                                     <span class="text-silver block text-[11px]">Yıl / KM</span>
@@ -947,7 +938,6 @@
                                 </div>
                             </div>
 
-                            <!-- Ekspertiz Kısa Özet -->
                             <p class="text-xs text-silver line-clamp-2 leading-relaxed">
                                 <i class="fa-solid fa-shield-halved text-gold mr-1"></i>
                                 ${car.expertiseSummary}
@@ -972,7 +962,6 @@
             });
         }
 
-        // Kasa Tipi, Marka ve Arama Filtreleri
         function setBodyFilter(category) {
             currentBodyFilter = category;
             document.querySelectorAll('.body-filter-btn').forEach(btn => {
@@ -1019,7 +1008,6 @@
             setBrandFilter('all');
         }
 
-        // İnteraktif Kuşbakışı Araç Boya/Değişen SVG Üretici
         function buildExpertiseSvg(parts) {
             const colorMap = {
                 O:  { fill: '#3F3F46', stroke: '#71717A', label: '' },
@@ -1032,7 +1020,6 @@
 
             return `
             <svg viewBox="0 0 260 220" class="w-full h-auto select-none">
-                <!-- ÜST GÖRÜNÜM -->
                 <g transform="translate(82, 12)">
                     <path d="M16,14 Q48,4 80,14 L76,56 L20,56 Z" fill="${c('hood').fill}" stroke="${c('hood').stroke}" stroke-width="1.5"/>
                     <text x="48" y="39" fill="#FFF" font-size="11" font-weight="700" text-anchor="middle">${c('hood').label}</text>
@@ -1048,7 +1035,6 @@
                     <text x="48" y="178" fill="#FFF" font-size="11" font-weight="700" text-anchor="middle">${c('trunk').label}</text>
                 </g>
 
-                <!-- SOL YAN PROFİL -->
                 <g transform="translate(10, 18)">
                     <text x="28" y="8" fill="#A1A1AA" font-size="9" font-weight="600" text-anchor="middle">SOL YAN</text>
                     <rect x="10" y="16" width="36" height="38" rx="6" fill="${c('frontLeftFender').fill}" stroke="${c('frontLeftFender').stroke}" stroke-width="1.5"/>
@@ -1064,7 +1050,6 @@
                     <text x="28" y="172" fill="#FFF" font-size="10" font-weight="700" text-anchor="middle">${c('rearLeftFender').label}</text>
                 </g>
 
-                <!-- SAĞ YAN PROFİL -->
                 <g transform="translate(194, 18)">
                     <text x="28" y="8" fill="#A1A1AA" font-size="9" font-weight="600" text-anchor="middle">SAĞ YAN</text>
                     <rect x="10" y="16" width="36" height="38" rx="6" fill="${c('frontRightFender').fill}" stroke="${c('frontRightFender').stroke}" stroke-width="1.5"/>
@@ -1082,7 +1067,6 @@
             </svg>`;
         }
 
-        // Parça Durum Özeti Listesi Oluşturma
         function buildPartsBreakdown(parts) {
             const partNames = {
                 hood: "Motor Kaputu",
@@ -1128,7 +1112,6 @@
             `;
         }
 
-        // Modal Aç / Kapat
         const modal = document.getElementById('vehicle-modal');
 
         function openModal(id) {
@@ -1203,7 +1186,6 @@
             if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
         });
 
-        // Mobil Menü
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const menuIcon = document.getElementById('menu-icon');
@@ -1220,7 +1202,6 @@
             });
         });
 
-        // Toast Bildirim
         function showToast(msg) {
             const container = document.getElementById('toast-container');
             const toast = document.createElement('div');
@@ -1230,7 +1211,6 @@
             setTimeout(() => toast.remove(), 3200);
         }
 
-        // Adres Kopyalama
         function copyAddress() {
             const text = document.getElementById('store-address').innerText.trim();
             const textarea = document.createElement('textarea');
@@ -1248,7 +1228,6 @@
             document.body.removeChild(textarea);
         }
 
-        // İletişim Formu -> WhatsApp Yönlendirme
         document.getElementById('contact-form').addEventListener('submit', function(e) {
             e.preventDefault();
             const topic = document.getElementById('form-topic').value;
@@ -1264,7 +1243,6 @@
             window.open(waUrl, '_blank', 'noopener,noreferrer');
         });
 
-        // Başlangıç Yüklemesi
         renderVehicles(vehicles);
     </script>
 </body>
